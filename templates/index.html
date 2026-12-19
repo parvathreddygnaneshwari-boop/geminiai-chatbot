@@ -1,0 +1,98 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gemini AI Assistant</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="app-container">
+
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+
+        <div class="sidebar-header">
+            <h2>✨ Gemini AI</h2>
+            <button id="close-sidebar" class="icon-btn">✕</button>
+        </div>
+
+        <button id="new-chat" class="new-chat-btn">
+            + New Chat
+        </button>
+
+        <h3 class="history-title">Recent Chats</h3>
+
+        <div id="chat-history" class="chat-history">
+            <p class="empty-history">Your chats will appear here.</p>
+        </div>
+
+        <div class="sidebar-footer">
+            <p>Powered by Google Gemini</p>
+        </div>
+
+    </aside>
+
+    <!-- Main Chat Area -->
+    <main class="main-content">
+
+        <header class="topbar">
+            <button id="menu-btn" class="icon-btn">☰</button>
+
+            <h2>AI Assistant</h2>
+
+            <button id="theme-toggle" class="icon-btn"
+                title="Change theme">🌙</button>
+        </header>
+
+        <!-- Chat Messages -->
+        <section id="chat-box" class="chat-box">
+
+            <div class="welcome-screen" id="welcome-screen">
+                <div class="welcome-icon">✨</div>
+                <h1>How can I help you today?</h1>
+                <p>Ask me anything. I'm here to help!</p>
+            </div>
+
+        </section>
+
+        <!-- Input Area -->
+        <footer class="input-area">
+
+            <form id="chat-form">
+
+                <input
+                    type="text"
+                    id="user-input"
+                    placeholder="Message Gemini AI..."
+                    autocomplete="off"
+                    required
+                >
+
+                <button type="button" id="voice-btn"
+                    class="icon-btn" title="Voice input">🎤</button>
+
+                <button type="submit" id="send-btn">
+                    ➤
+                </button>
+
+            </form>
+
+            <p class="disclaimer">
+                Gemini AI can make mistakes. Verify important information.
+            </p>
+
+        </footer>
+
+    </main>
+
+</div>
+
+<script src="/static/script.js"></script>
+
+</body>
+</html>
+
